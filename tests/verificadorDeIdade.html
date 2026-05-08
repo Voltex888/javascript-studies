@@ -1,0 +1,14 @@
+<input type="number" id="idade">
+<button onclick="verificar()">Verificar</button>
+<script>
+    function verificar(){
+        let idade = Number(document.getElementById("idade").value);
+
+        if (idade >= 18){
+            alert("É maior de idade");
+        }
+        else{
+            alert("É menor de idade");
+        }
+    }
+</script>
